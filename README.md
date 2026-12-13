@@ -4,6 +4,14 @@ An institutional-grade full-stack quantitative housing research application comp
 
 ---
 
+## Dashboard Preview
+
+| Editorial Light Theme | Charcoal Dark Theme |
+| :---: | :---: |
+| ![Smart Rent-vs-Buy Simulator — Light Theme](docs/light-theme.png) | ![Smart Rent-vs-Buy Simulator — Dark Theme](docs/dark-theme.png) |
+
+---
+
 ## Key Capabilities
 
 - **Live Euro-Area Macro Benchmarks (`app/data/benchmarks.py`)**: Queries public ECB Data Portal (MIR Euro-area mortgage rates) and Eurostat (`prc_hpi_q` House Price Index) endpoints with a 24-hour local JSON cache and deterministic fallback assumptions (`3.5%` mortgage rate, `2.5%` home appreciation, `2.2%` rent inflation, `7.0%` global equity ETF return, `2.0%` CPI inflation).
